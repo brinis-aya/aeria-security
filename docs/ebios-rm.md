@@ -26,7 +26,7 @@ Méthode : EBIOS Risk Manager (ANSSI, version 2018). Étude réalisée en novemb
 
 ### Missions
 
-1. **Mesurer** la qualité de l'air au Havre (réseau de capteurs, module 1).
+1. **Mesurer** la qualité de l'air à Mostaganem (réseau de capteurs, module 1).
 2. **Informer** le public : indice ATMO observé et prévu à J+1 (modules 2, 3, 6).
 3. **Maintenir** le parc de capteurs (module 4).
 
@@ -100,7 +100,7 @@ Pertinence = motivation × ressources × activité (1 à 4 chacun), ramenée en 
 | SR1 | Industriel de la zone portuaire en dépassement | OV1 : masquer ses épisodes de pollution, éviter sanctions et image négative | 3 | 3 | 2 | élevée | **oui** |
 | SR2 | Militant ou hacktiviste environnemental | OV2 : provoquer une fausse alerte spectaculaire pour médiatiser une cause | 3 | 2 | 3 | élevée | **oui** |
 | SR3 | Cybercriminel opportuniste | OV3 : chiffrer les bases et demander une rançon | 2 | 3 | 4 | élevée | **oui** |
-| SR4 | Vandale ou voleur | OV4 : dégrader ou voler du matériel exposé sur la voie publique | 2 | 1 | 4 | moyenne | **oui** (observé : vol du capteur LH-009) |
+| SR4 | Vandale ou voleur | OV4 : dégrader ou voler du matériel exposé sur la voie publique | 2 | 1 | 4 | moyenne | **oui** (observé : vol du capteur MG-009) |
 | SR5 | Initié malveillant (technicien, prestataire) | OV5 : falsifier des interventions, nuire après un conflit | 1 | 2 | 1 | faible | non (couvert par la traçabilité RG12) |
 | SR6 | Attaquant de la chaîne d'approvisionnement logicielle | OV6 : diffuser du code malveillant via une dépendance ou une action CI | 2 | 4 | 2 | moyenne | **oui** |
 

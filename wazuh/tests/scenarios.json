@@ -33,15 +33,15 @@
    "repeat": 1, "expect": "100701"},
 
   {"name": "ingestion: one rejected reading",
-   "line": "2026-11-12T13:16:23.406+01:00  INFO 36808 --- [aeria-iot-sensors] [l: aeria-ingest] f.aeria.sensors.ingest.IngestionService  : Rejected reading from LH-006: [no2 out of range [0.0, 2000.0]]",
-   "repeat": 1, "expect": "100720", "fields": {"aeria.sensor": "LH-006"}},
+   "line": "2026-11-12T13:16:23.406+01:00  INFO 36808 --- [aeria-iot-sensors] [l: aeria-ingest] f.aeria.sensors.ingest.IngestionService  : Rejected reading from MG-006: [no2 out of range [0.0, 2000.0]]",
+   "repeat": 1, "expect": "100720", "fields": {"aeria.sensor": "MG-006"}},
 
   {"name": "ingestion: burst of rejected readings from one sensor",
-   "line": "2026-11-12T13:16:23.406+01:00  INFO 36808 --- [aeria-iot-sensors] [l: aeria-ingest] f.aeria.sensors.ingest.IngestionService  : Rejected reading from LH-003: [pm25 > pm10]",
+   "line": "2026-11-12T13:16:23.406+01:00  INFO 36808 --- [aeria-iot-sensors] [l: aeria-ingest] f.aeria.sensors.ingest.IngestionService  : Rejected reading from MG-003: [pm25 > pm10]",
    "repeat": 8, "expect": "100721"},
 
   {"name": "ingestion: malformed messages (fuzzing)",
-   "line": "2026-11-12T13:20:01.000+01:00  WARN 36808 --- [aeria-iot-sensors] [l: aeria-ingest] f.aeria.sensors.ingest.IngestionService  : Malformed message on aeria/sensors/LH-001/measurements: Unexpected character ('<' (code 60))",
+   "line": "2026-11-12T13:20:01.000+01:00  WARN 36808 --- [aeria-iot-sensors] [l: aeria-ingest] f.aeria.sensors.ingest.IngestionService  : Malformed message on aeria/sensors/MG-001/measurements: Unexpected character ('<' (code 60))",
    "repeat": 5, "expect": "100723"},
 
   {"name": "MQTT: client refused",

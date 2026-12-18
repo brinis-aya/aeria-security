@@ -5,7 +5,7 @@ Decoders and rules (ids 100700–100799) for three log sources:
 | Source | Log line | Rules |
 |---|---|---|
 | Back-office (module 4) | `AERIA-SECURITY event=login_failure user=… ip=… reason=…` | 100701 failed login · **100702 password guessing** (5 in 2 min, same IP) · 100703 account locked · 100704 login · **100705 login right after password guessing** (level 12) · 100706 access denied · **100707 repeated privilege abuse** |
-| Ingestion (module 1) | `IngestionService : Rejected reading from LH-003: […]` | 100720 rejected reading · **100721 burst from one sensor** (fault or forged messages) · 100722 malformed message · **100723 fuzzing** |
+| Ingestion (module 1) | `IngestionService : Rejected reading from MG-003: […]` | 100720 rejected reading · **100721 burst from one sensor** (fault or forged messages) · 100722 malformed message · **100723 fuzzing** |
 | Mosquitto | `Client … disconnected, not authorised.` / `New connection from ip:port on port 1883.` | 100741 refused client · **100742 credential guessing** · **100743 clear-text MQTT from the network** |
 
 Each rule carries its MITRE ATT&CK technique (T1110, T1078, T1565.002, T1040…) and refers to the EBIOS RM
