@@ -45,7 +45,7 @@ cross-checking against reference stations and the forecast model.
 
 ## Wazuh
 
-[`wazuh/`](wazuh): decoders and 15 rules for the back-office security log, the sensor ingestion service and
+[`wazuh/`](wazuh): decoders and 16 rules for the back-office security log, the sensor ingestion service and
 Mosquitto, with MITRE ATT&CK mapping. Among them: password guessing, **successful login right after password
 guessing** (level 12), privilege abuse, bursts of rejected readings from one sensor (forged data), MQTT credential
 guessing, clear-text MQTT from the network. Tested in CI against the official `wazuh-manager:4.14.9` image.
@@ -69,6 +69,8 @@ docker rm -f wazuh-test
 
 Each scenario replays real log lines (password guessing, login right after guessing, privilege abuse,
 forged sensor data, MQTT credential guessing…) and checks the rule and level that fire.
+
+After adding a rule, `python scripts/check_rule_ids.py` checks its id (100700–100799, no duplicate) without Docker.
 
 **2. The known vulnerabilities of a module's dependencies** (osv.dev):
 

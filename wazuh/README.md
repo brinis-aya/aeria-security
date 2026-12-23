@@ -25,6 +25,14 @@ and Mosquitto log files, `log_format` `syslog`).
 
 ## Test
 
+Rule ids, in a second and without Docker: all within 100700–100799, none used twice, even across files.
+
+```bash
+python scripts/check_rule_ids.py
+```
+
+Behaviour of the rules, on a real manager:
+
 ```bash
 python scripts/test_wazuh_rules.py --container <disposable-manager>
 ```
