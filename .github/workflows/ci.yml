@@ -18,6 +18,10 @@ jobs:
           for f in wazuh/decoders/*.xml wazuh/rules/*.xml; do
             python3 -c "import sys, xml.dom.minidom as m; m.parseString('<root>' + open(sys.argv[1]).read().split('-->', 1)[-1] + '</root>')" "$f"
           done
+      - name: Rule ids (100700-100799, no duplicates)
+        run: |
+          python3 scripts/test_check_rule_ids.py
+          python3 scripts/check_rule_ids.py
       - name: Start a disposable Wazuh manager (same version as the lab)
         run: |
           docker run -d --name wazuh wazuh/wazuh-manager:4.14.9
